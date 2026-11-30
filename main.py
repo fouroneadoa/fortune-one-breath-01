@@ -8,7 +8,12 @@ every run.
 Gate (competition detail + RULES.txt, verified): entry.txt must be UTF-8
 text of 1 to 80 characters, not only whitespace. The fortune below is
 78 characters, so it passes with margin. It is written with NO trailing
-newline, because the gate counts every character of the file.
+newline, because the gate counts every character of the file — a trailing
+newline would add a character and waste one of the 80, for no benefit.
+
+Tie-break note: when scores tie, the bounty prefers the shorter text
+(fewer bytes), so keeping the fortune at 78 characters and writing it
+with no trailing newline also helps on ties, not just on the gate.
 """
 
 import os
